@@ -71,21 +71,22 @@ pio run --target upload --environment m5stack_core2_release
 ## **🎯 WHAT YOU GET**
 
 ### **✅ Working Games:**
-- **Tic-Tac-Toe**: Complete touch-based gameplay with win detection
-- **Tetris**: Active gameplay with falling pieces, collision detection, scoring, and speed progression
-- **Snake**: Full game with food collection, wrap-around movement, scoring, and speed increase
+- **Tic-Tac-Toe**: Complete touch-based gameplay with win detection, AI opponent, haptic feedback
+- **Tetris**: Active gameplay with falling pieces, collision detection, scoring, speed progression, and visual effects
+- **Snake**: Full game with food collection, wrap-around movement, scoring, speed increase, and smooth controls
+- **Tilt-Maze**: Physics-based accelerometer maze with procedural generation, tilt controls, and particle effects
 - **Info Screen**: Platform specifications and system information
 
 ### **⚡ Features:**
-- Touch gesture controls for Tic-Tac-Toe
-- Button-based navigation for all games
-- Active gameplay mechanics (Tetris falling blocks, Snake movement)
-- Progressive difficulty (speed increases)
-- Real-time scoring systems
-- Beautiful visual effects and smooth animations
-- Professional UI design with clear game boards
-- Battery-optimized performance
-- Compact firmware (426KB with room for expansion)
+- **Advanced Controls**: Touch gestures for Tic-Tac-Toe, accelerometer tilt for Tilt-Maze, buttons for all games
+- **Haptic Feedback**: Vibration patterns for all interactions, collisions, wins, and game events
+- **RGB LED System**: Dynamic lighting effects, game-specific colors, battery indicators, and ambiance
+- **Active Gameplay**: Real-time physics simulation, falling blocks, smooth movement, collision detection
+- **Progressive Difficulty**: Speed increases, score tracking, best scores, and adaptive challenges
+- **Professional Graphics**: Gradient effects, smooth animations, particle systems, and polished UI
+- **Enhanced UI**: Perfect 320x240 alignment for M5Stack Core2, intuitive navigation
+- **Battery-Aware Performance**: Power management with low-power modes and efficient rendering
+- **Advanced Features**: AI opponents, procedural maze generation, accelerometer calibration
 
 ---
 
@@ -121,10 +122,17 @@ pio run --environment m5stack_core2_release
 
 ### **Game Controls:**
 - **Menu Navigation**: Button A (Select), Button B (Navigate Up), Button C (Back)
-- **Tic-Tac-Toe**: Touch screen to place X or O marks, Button C to return to menu
-- **Tetris**: Button A (Start), Button A/B (Move Right/Left when active), Button C (Menu)
-- **Snake**: Button A (Start), Button B (Turn clockwise when active), Button C (Menu)
+- **Tic-Tac-Toe**: Touch screen to place marks, haptic feedback on touches, Button C (Menu)
+- **Tetris**: Button A (Start/Move Right), Button B (Rotate), Button C (Menu)
+- **Snake**: Button A (Start), Button B (Turn clockwise), smooth directional controls, Button C (Menu)
+- **Tilt-Maze**: Tilt device to move ball (physics-based), Button C (Menu/Reset), haptic feedback on walls
 - **Info**: Button C (Return to menu)
+
+### **Special Features:**
+- **Haptic Patterns**: Different vibrations for wins, losses, collisions, and menu navigation
+- **LED Feedback**: Game-specific colors, battery indicators, celebration effects
+- **Tilt Controls**: Calibrated accelerometer response for precise maze navigation
+- **Touch Integration**: Responsive touch grid with visual and haptic confirmation
 
 ---
 

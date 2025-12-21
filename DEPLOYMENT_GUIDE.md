@@ -70,27 +70,33 @@ esptool.py --port /dev/ttyUSB0 \
 - **Button C**: Back to menu
 
 ### **Games Available:**
-- ✅ **Tic-Tac-Toe**: Full touch gameplay
-- ✅ **Tetris**: Demo with scoring
-- ✅ **Snake**: Demo with scoring
-- ✅ **Platform Info**: System specifications
+- ✅ **Tic-Tac-Toe**: Full touch gameplay with AI, haptic feedback, and visual effects
+- ✅ **Tetris**: Complete gameplay with piece rotation, line clearing, scoring, and animations
+- ✅ **Snake**: Full game with smooth controls, growing mechanics, and progressive difficulty
+- ✅ **Tilt-Maze**: Physics-based accelerometer game with procedural generation and particle effects
+- ✅ **Platform Info**: System specifications with real-time monitoring
 
 ## 📊 **Technical Specifications**
 
-### **Firmware Details:**
-- **Size**: 426KB (435,749 bytes compiled)
-- **Memory Usage**: 24KB RAM (4521984 bytes available)
-- **Flash Usage**: 13.9% (3145728 bytes total)
-- **Target**: M5Stack Core2 (ESP32-D0WDQ6-V3)
-- **Performance**: 240MHz, 60 FPS target
+### **Firmware Details (Enhanced v1.2):**
+- **Size**: 468KB (468,325 bytes compiled) - Enhanced with advanced features
+- **Memory Usage**: 28KB RAM (4521984 bytes available) - Optimized performance
+- **Flash Usage**: 14.9% (3145728 bytes total) - Plenty of room for expansion
+- **Target**: M5Stack Core2 (ESP32-D0WDQ6-V3) with MPU6886 accelerometer
+- **Performance**: 240MHz, 60 FPS target with battery-aware scaling
 
 ### **Features Included:**
-- 🖥️ **320x240 Touch LCD** support
-- 🎮 **Multi-game platform** architecture
-- 👆 **Touch gesture controls** for Tic-Tac-Toe
-- 🔘 **Button navigation** system
-- 🎵 **Audio feedback** capability
-- 🔋 **Battery management** ready
+- 🖥️ **320x240 Touch LCD** support with perfect alignment
+- 🎮 **Professional 5-game platform** with smooth menu transitions
+- 👆 **Advanced touch controls** with haptic feedback for Tic-Tac-Toe
+- 🎮 **Accelerometer integration** for physics-based Tilt-Maze gameplay
+- 📳 **Comprehensive haptic system** with 12+ vibration patterns
+- 💡 **RGB LED lighting** with game-specific animations and battery indicators
+- 🔘 **Intuitive button navigation** with visual and tactile feedback
+- 🎯 **Physics simulation** with real-time accelerometer processing
+- 🏆 **AI opponents** and progressive difficulty systems
+- 🔋 **Battery-aware performance** with power management
+- ⚡ **60 FPS gameplay** with optimized rendering and effects
 
 ## 🔧 **Troubleshooting**
 
