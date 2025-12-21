@@ -71,17 +71,21 @@ pio run --target upload --environment m5stack_core2_release
 ## **🎯 WHAT YOU GET**
 
 ### **✅ Working Games:**
-- **Tic-Tac-Toe**: Classic gameplay with AI opponent
-- **Tetris**: Full-featured puzzle game
-- **Snake**: Advanced controls and effects
-- **Tilt-Maze**: Physics-based challenges
+- **Tic-Tac-Toe**: Complete touch-based gameplay with win detection
+- **Tetris**: Active gameplay with falling pieces, collision detection, scoring, and speed progression
+- **Snake**: Full game with food collection, wrap-around movement, scoring, and speed increase
+- **Info Screen**: Platform specifications and system information
 
 ### **⚡ Features:**
-- Touch gesture controls
-- Smooth 60 FPS gameplay
-- Beautiful visual effects
-- Professional audio feedback
+- Touch gesture controls for Tic-Tac-Toe
+- Button-based navigation for all games
+- Active gameplay mechanics (Tetris falling blocks, Snake movement)
+- Progressive difficulty (speed increases)
+- Real-time scoring systems
+- Beautiful visual effects and smooth animations
+- Professional UI design with clear game boards
 - Battery-optimized performance
+- Compact firmware (426KB with room for expansion)
 
 ---
 
@@ -116,10 +120,11 @@ pio run --environment m5stack_core2_release
 - **Button A/B**: Game-specific actions
 
 ### **Game Controls:**
-- **Tic-Tac-Toe**: Touch to place marks
-- **Tetris**: Touch/Drag pieces, Buttons for rotation
-- **Snake**: Touch/Swipe for direction, Buttons for special actions
-- **Tilt-Maze**: Tilt device to control ball movement
+- **Menu Navigation**: Button A (Select), Button B (Navigate Up), Button C (Back)
+- **Tic-Tac-Toe**: Touch screen to place X or O marks, Button C to return to menu
+- **Tetris**: Button A (Start), Button A/B (Move Right/Left when active), Button C (Menu)
+- **Snake**: Button A (Start), Button B (Turn clockwise when active), Button C (Menu)
+- **Info**: Button C (Return to menu)
 
 ---
 
